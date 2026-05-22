@@ -1,0 +1,24 @@
+{
+  "name": "lingmo-uniapp",
+  "version": "1.0.0",
+  "description": "灵墨AI - AI小红书创作工具",
+  "scripts": {
+    "dev:h5": "uni",
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "dev:mp-alipay": "uni -p mp-alipay",
+    "dev:app": "uni -p app",
+    "build:h5": "uni build -p h5",
+    "build:mp-weixin": "uni build -p mp-weixin",
+    "build:mp-alipay": "uni build -p mp-alipay",
+    "build:app": "uni build -p app"
+  },
+  "dependencies": {
+    "pinia": "^2.1.7",
+    "vue": "^3.4.21",
+    "vue-demi": "^0.14.10"
+  },
+  "devDependencies": {
+    "sass": "^1.69.7",
+    "vite": "^5.1.0"
+  }
+}

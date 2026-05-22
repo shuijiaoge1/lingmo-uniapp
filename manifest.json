@@ -1,0 +1,114 @@
+{
+  "name": "灵墨AI",
+  "appid": "__UNI__LINGMO_AI",
+  "description": "AI驱动的小红书内容创作工具",
+  "versionName": "1.0.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "app-plus": {
+    "usingComponents": true,
+    "nvueStyleCompiler": "uni-app",
+    "compilerVersion": 3,
+    "safearea": {
+      "background": "#FFFFFF",
+      "bottom": {
+        "offset": "auto"
+      }
+    },
+    "statusbar": {
+      "immersed": false,
+      "style": "dark"
+    },
+    "splashscreen": {
+      "alwaysShowBeforeRender": true,
+      "waiting": true,
+      "autoclose": true,
+      "delay": 0
+    },
+    "modules": {
+      "Payment": {},
+      "Camera": {},
+      "Gallery": {}
+    },
+    "distribute": {
+      "android": {
+        "minSdkVersion": 21,
+        "targetSdkVersion": 33,
+        "permissions": [
+          "<uses-permission android:name=\"android.permission.INTERNET\"/>",
+          "<uses-permission android:name=\"android.permission.ACCESS_NETWORK_STATE\"/>",
+          "<uses-permission android:name=\"android.permission.CAMERA\"/>",
+          "<uses-permission android:name=\"android.permission.READ_EXTERNAL_STORAGE\"/>",
+          "<uses-permission android:name=\"android.permission.WRITE_EXTERNAL_STORAGE\"/>",
+          "<uses-permission android:name=\"android.permission.READ_MEDIA_IMAGES\"/>"
+        ]
+      },
+      "ios": {
+        "dSYMs": false,
+        "privacyDescription": {
+          "NSCameraUsageDescription": "用于拍照上传图片生成笔记封面",
+          "NSPhotoLibraryUsageDescription": "用于选择图片上传生成笔记或封面",
+          "NSPhotoLibraryAddUsageDescription": "用于保存AI生成的封面图到相册"
+        }
+      },
+      "sdkConfigs": {}
+    }
+  },
+  "h5": {
+    "title": "灵墨AI - AI小红书创作工具",
+    "router": {
+      "mode": "hash"
+    },
+    "devServer": {
+      "port": 8080
+    }
+  },
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": true,
+      "minified": true,
+      "minifyWXSS": true,
+      "minifyWXML": true
+    },
+    "permission": {
+      "scope.userLocation": {
+        "desc": "用于优化内容推荐"
+      },
+      "scope.writePhotosAlbum": {
+        "desc": "用于保存AI生成的封面图到相册"
+      },
+      "scope.camera": {
+        "desc": "用于拍照上传图片生成笔记"
+      }
+    },
+    "requiredPrivateInfos": [
+      "chooseImage",
+      "saveImageToPhotosAlbum"
+    ],
+    "networkTimeout": {
+      "request": 120000,
+      "connectSocket": 60000,
+      "uploadFile": 120000,
+      "downloadFile": 120000
+    },
+    "usingComponents": true,
+    "lazyCodeLoading": "requiredComponents"
+  },
+  "mp-alipay": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": true,
+      "minified": true
+    },
+    "networkTimeout": {
+      "request": 120000,
+      "uploadFile": 120000,
+      "downloadFile": 120000
+    }
+  }
+}
